@@ -1,21 +1,22 @@
 {
-  "checked_at": "2026-11-09T04:46:09+00:00",
+  "checked_at": "2026-11-16T05:09:57+00:00",
   "source_count": 31,
   "sources": {
     "https://helpx.adobe.com/jp/creative-cloud/apps/generative-ai/generative-credits-faq.html": {
       "name": "Adobe Firefly",
       "url": "https://helpx.adobe.com/jp/creative-cloud/apps/generative-ai/generative-credits-faq.html",
-      "checked_at": "2026-11-09T04:46:06+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "生成クレジット FAQ | Creative Cloud",
-      "content_sha256": "293e16601938ced810cc2871adc4270b2ae5aac785121ee946844d97a9d7b1fa",
+      "content_sha256": "3ac49a3ee19b4355cdfc0d05c4f1d5f69230b9fca1ccd3f76dae5f2e35b63a84",
       "error": "",
-      "access_class": "ok"
+      "access_class": "ok",
+      "change": "page text changed"
     },
     "https://helpx.adobe.com/stock/contributor/submit-your-content/submit-generative-ai-content/submit-generative-ai-content.html": {
       "name": "Adobe Stock（AI素材投稿ルール）",
       "url": "https://helpx.adobe.com/stock/contributor/submit-your-content/submit-generative-ai-content/submit-generative-ai-content.html",
-      "checked_at": "2026-11-09T04:46:08+00:00",
+      "checked_at": "2026-11-16T05:09:55+00:00",
       "http_status": 200,
       "title": "Submit AI-generated content to Adobe Stock | Stock",
       "content_sha256": "e6000fa90293c7f17b5f0ffcfdc9324351a45ece9a602599238cbe49474ef50b",
@@ -25,7 +26,7 @@
     "https://www.canva.com/help/new-canva-ai-faq/": {
       "name": "Canva AI",
       "url": "https://www.canva.com/help/new-canva-ai-faq/",
-      "checked_at": "2026-11-09T04:46:06+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 403,
       "title": "",
       "content_sha256": "",
@@ -35,7 +36,7 @@
     "https://help.openai.com/ja-jp/articles/6783457-what-is-chatgpt": {
       "name": "ChatGPT（画像生成）",
       "url": "https://help.openai.com/ja-jp/articles/6783457-what-is-chatgpt",
-      "checked_at": "2026-11-09T04:46:06+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 403,
       "title": "",
       "content_sha256": "",
@@ -45,7 +46,7 @@
     "https://clipdrop.co/": {
       "name": "Clipdrop",
       "url": "https://clipdrop.co/",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "Create stunning visuals in seconds with AI.",
       "content_sha256": "2c42baa932a98ed204f69ae962e22110a8cab7b121907dec70cb65f56bbd5484",
@@ -55,7 +56,7 @@
     "https://www.craiyon.com/en": {
       "name": "Craiyon",
       "url": "https://www.craiyon.com/en",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 403,
       "title": "",
       "content_sha256": "",
@@ -65,7 +66,7 @@
     "https://support.fotor.com/hc/en-us/articles/900006654446-Commercial-Use": {
       "name": "Fotor AI",
       "url": "https://support.fotor.com/hc/en-us/articles/900006654446-Commercial-Use",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 403,
       "title": "",
       "content_sha256": "",
@@ -75,7 +76,7 @@
     "https://www.freepik.com/ai/docs/ai-images-copyright-and-usage-rules": {
       "name": "Freepik AI Suite",
       "url": "https://www.freepik.com/ai/docs/ai-images-copyright-and-usage-rules",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 403,
       "title": "",
       "content_sha256": "",
@@ -85,10 +86,10 @@
     "https://support.google.com/gemini/answer/14286560?hl=ja": {
       "name": "Google Gemini（画像生成）",
       "url": "https://support.google.com/gemini/answer/14286560?hl=ja",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "Gemini アプリで画像を生成、編集する - パソコン - Gemini アプリ ヘルプ",
-      "content_sha256": "2153913933a93a72ab7fd0e1b1c62dac76d5ab8ddae62c3fe2ea5f31b042a768",
+      "content_sha256": "6ddac4179041299c921078acc3b130ba4356961eda7fdf7aa8934f8241d22231",
       "error": "",
       "access_class": "ok",
       "change": "page text changed"
@@ -96,7 +97,7 @@
     "https://labs.google/fx/ja/faq": {
       "name": "Google ImageFX",
       "url": "https://labs.google/fx/ja/faq",
-      "checked_at": "2026-11-09T04:46:08+00:00",
+      "checked_at": "2026-11-16T05:09:55+00:00",
       "http_status": 200,
       "title": "labs.google/fx",
       "content_sha256": "c8605a790edc3f537fd4a2c28777d29241a560093fb798ac64cc26284f62e6bc",
@@ -106,7 +107,7 @@
     "https://ideogram.ai/pricing/": {
       "name": "Ideogram",
       "url": "https://ideogram.ai/pricing/",
-      "checked_at": "2026-11-09T04:46:06+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "Pricing — Ideogram",
       "content_sha256": "57837a29bdb74971a1913c2987f1e2a2c924f89fe76ee0e9b4330be8abc1fd84",
@@ -116,28 +117,29 @@
     "https://kling.ai/docs/user-policy": {
       "name": "Kling AI",
       "url": "https://kling.ai/docs/user-policy",
-      "checked_at": "2026-11-09T04:46:08+00:00",
+      "checked_at": "2026-11-16T05:09:55+00:00",
       "http_status": 200,
-      "title": "Kling AI: Next-Gen AI Video & Image Generator",
-      "content_sha256": "c1d745d88fd39a0ccda255f0f203f237940a9de1e3295b22ddb73df8ebe404ea",
+      "title": "Kling AI Terms of Service",
+      "content_sha256": "3f414b46fdc363a0dbdf5a66a5c2cdf735ba13898580bfb5c096016df0728e45",
       "error": "",
-      "access_class": "ok"
+      "access_class": "ok",
+      "change": "page title changed, page text changed"
     },
     "https://www.krea.ai/pricing": {
       "name": "Krea",
       "url": "https://www.krea.ai/pricing",
-      "checked_at": "2026-11-09T04:46:06+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
-      "title": "Krea",
-      "content_sha256": "29202de24946e6484bb328111d988c529cc732f6f287e65fa8332ac9a4c4cdf4",
+      "title": "Krea Pricing | AI Creative Tools for Everyone",
+      "content_sha256": "091d901ee4e76148d7986b2c11eb85a3ee21765a89c08ef848c0643aa3220c53",
       "error": "",
       "access_class": "ok",
-      "change": "page text changed"
+      "change": "page title changed, page text changed"
     },
     "https://intercom.help/leonardo-ai/en/articles/8044018-commercial-usage": {
       "name": "Leonardo.Ai",
       "url": "https://intercom.help/leonardo-ai/en/articles/8044018-commercial-usage",
-      "checked_at": "2026-11-09T04:46:06+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "Commercial Usage | Leonardo.Ai Help Center",
       "content_sha256": "c36c693daeca4b3f1ec929d92599e8fbadd92f3b14c8ae7481157aaa5738968e",
@@ -147,7 +149,7 @@
     "https://lumalabs.ai/learning-hub/licensing": {
       "name": "Luma Dream Machine",
       "url": "https://lumalabs.ai/learning-hub/licensing",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "Dream Machine Guide: Licensing",
       "content_sha256": "43fa828b4dbf9bc7b17d92d7af4ccbdef3baba297fb853f4ae08e24466708c37",
@@ -157,7 +159,7 @@
     "https://support.microsoft.com/ja-jp/designer/frequently-asked-questions-about-microsoft-designer": {
       "name": "Microsoft Designer Image Creator",
       "url": "https://support.microsoft.com/ja-jp/designer/frequently-asked-questions-about-microsoft-designer",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "Microsoft Designer についてよく寄せられる質問 | Microsoft Support プライバシーに関する選択のオプトアウト アイコン プライバシーに関する選択のオプトアウト アイコン",
       "content_sha256": "f4e4a40982c1de08feb8f77444c469fde93e0fb651add9f844789e47ddfa244b",
@@ -167,7 +169,7 @@
     "https://docs.midjourney.com/hc/en-us/articles/27870375276557-Using-Images-Videos-Commercially": {
       "name": "Midjourney",
       "url": "https://docs.midjourney.com/hc/en-us/articles/27870375276557-Using-Images-Videos-Commercially",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 403,
       "title": "",
       "content_sha256": "",
@@ -177,7 +179,7 @@
     "https://help.nightcafe.studio/portal/en/kb/articles/does-the-license-allow-me-to-sell-my-creations-or-use-them-for-commercial-purposes": {
       "name": "NightCafe",
       "url": "https://help.nightcafe.studio/portal/en/kb/articles/does-the-license-allow-me-to-sell-my-creations-or-use-them-for-commercial-purposes",
-      "checked_at": "2026-11-09T04:46:08+00:00",
+      "checked_at": "2026-11-16T05:09:55+00:00",
       "http_status": 200,
       "title": "",
       "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -187,10 +189,10 @@
     "https://openart.ai/terms/": {
       "name": "OpenArt",
       "url": "https://openart.ai/terms/",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "Terms & Policies | OpenArt",
-      "content_sha256": "b9ede1ca9bc293bd61285eea8c90bd4620bd79bf023a4020007af9db96031de7",
+      "content_sha256": "285913822d621fc837d0b468a8adb033613bddac12386ee3bfe7b26bced052d9",
       "error": "",
       "access_class": "ok",
       "change": "page text changed"
@@ -198,7 +200,7 @@
     "https://help.photoroom.com/en/articles/4566325-are-photoroom-templates-and-images-free-to-use-commercially": {
       "name": "PhotoRoom AI",
       "url": "https://help.photoroom.com/en/articles/4566325-are-photoroom-templates-and-images-free-to-use-commercially",
-      "checked_at": "2026-11-09T04:46:08+00:00",
+      "checked_at": "2026-11-16T05:09:55+00:00",
       "http_status": 200,
       "title": "Are Photoroom templates and images free to use commercially? | Photoroom Help Center",
       "content_sha256": "663f0e0cfee6a9a6c2779edd52838ec53296b87c85b0c79420468b319ac94e93",
@@ -208,7 +210,7 @@
     "https://support.picsart.com/hc/en-us/articles/360004480318-Commercial-use": {
       "name": "Picsart AI",
       "url": "https://support.picsart.com/hc/en-us/articles/360004480318-Commercial-use",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 403,
       "title": "",
       "content_sha256": "",
@@ -218,10 +220,10 @@
     "https://pika.art/pricing?interval=month": {
       "name": "Pika",
       "url": "https://pika.art/pricing?interval=month",
-      "checked_at": "2026-11-09T04:46:06+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "Pika Pricing: Free, Starter, Creator & Fancy Plans Pika",
-      "content_sha256": "24d1e1c38db80bbc11097cc04d6ad066d9ef2048a658971cf784e6f58224bf14",
+      "content_sha256": "bf5be47f36b9fc61fcb48328d9fca9b4b5177c65614cd194d09cffc77cbac5b3",
       "error": "",
       "access_class": "ok",
       "change": "page text changed"
@@ -229,7 +231,7 @@
     "https://pixai.art/en/terms": {
       "name": "PixAI",
       "url": "https://pixai.art/en/terms",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "Terms of Service | Usage Guidelines | PixAI",
       "content_sha256": "db26a39074989222968d9c3dd675429fca0193cf39830e950c3272c86cf17e6b",
@@ -239,7 +241,7 @@
     "https://pixlr.com/jp/license-and-services-agreement/": {
       "name": "Pixlr AI",
       "url": "https://pixlr.com/jp/license-and-services-agreement/",
-      "checked_at": "2026-11-09T04:46:08+00:00",
+      "checked_at": "2026-11-16T05:09:55+00:00",
       "http_status": 200,
       "title": "License and Services Agreement - Pixlr.com",
       "content_sha256": "4c4cbde59800fe4a386836b8d5c599081c931e31309364576c698056db48302a",
@@ -249,7 +251,7 @@
     "https://playgroundai.com/terms": {
       "name": "Playground AI",
       "url": "https://playgroundai.com/terms",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "",
       "content_sha256": "322b6f2f0c1e7c67d926489a1306661e711e2bc58065e51deba7865d83f95a59",
@@ -259,18 +261,17 @@
     "https://www.recraft.ai/pricing?tab=plans": {
       "name": "Recraft",
       "url": "https://www.recraft.ai/pricing?tab=plans",
-      "checked_at": "2026-11-09T04:46:06+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "Pricing and plans - Recraft",
       "content_sha256": "e38fd5d9551b8a3bed06c31c034e3fdcb569cc74ffaef2817134c9f262e24c8e",
       "error": "",
-      "access_class": "ok",
-      "change": "page text changed"
+      "access_class": "ok"
     },
     "https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details": {
       "name": "Runway",
       "url": "https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details",
-      "checked_at": "2026-11-09T04:46:06+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 403,
       "title": "",
       "content_sha256": "",
@@ -280,7 +281,7 @@
     "https://www.seaart.ai/agents": {
       "name": "SeaArt AI",
       "url": "https://www.seaart.ai/agents",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "AI Creation Agent - Turn Words into Stunning Art & Videos",
       "content_sha256": "658671d5ebaaab4d9fe418e9acbf472e0b5eeb20957238e70a96d7b5c73805c6",
@@ -290,7 +291,7 @@
     "https://www.shutterstock.com/ja/license": {
       "name": "Shutterstock AI Image Generator",
       "url": "https://www.shutterstock.com/ja/license",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:55+00:00",
       "http_status": 403,
       "title": "",
       "content_sha256": "",
@@ -300,18 +301,17 @@
     "https://stability.ai/license": {
       "name": "Stability AI / Stable Diffusion",
       "url": "https://stability.ai/license",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 200,
       "title": "Stability AI License — Stability AI",
       "content_sha256": "a93362121c410f87079b738112760de09417e045069b73aa55b5a2620e22d1a2",
       "error": "",
-      "access_class": "ok",
-      "change": "page text changed"
+      "access_class": "ok"
     },
     "https://tensor.art/about/terms-of-service-new": {
       "name": "Tensor.Art",
       "url": "https://tensor.art/about/terms-of-service-new",
-      "checked_at": "2026-11-09T04:46:07+00:00",
+      "checked_at": "2026-11-16T05:09:54+00:00",
       "http_status": 403,
       "title": "",
       "content_sha256": "",
